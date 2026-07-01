@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0099/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 後出阿彌陀佛偈
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0373.xml
+    old_id: T12n0373
+hash: sha256:6d48bc3bd42b15f9d5fb75829276a7532404a437cec2e1f91d35a7c336d033e5
