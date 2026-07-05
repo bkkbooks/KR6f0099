@@ -7,9 +7,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR6f0099_T_001-0364b11, ed: T, 'n': 0364b11}
   - {type: xml-element, offset: 0, content: '', id: KR6f0099_T_001-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': Translator}}
   - {type: variant, offset: 0, length: 13, content: 古舊錄云闕譯人名，今紀後漢錄, 宋: 後漢失譯, 元: 後漢失譯師名, 明: 後漢失譯師名}
-  - {type: substitution, offset: 2, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 8, content: ，, id: KR6f0099_T_001-bkkpn1}
-  - {type: substitution, offset: 12, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 13, content: '', id: KR6f0099_T_001-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': Translator}}
   - {type: line-break, offset: 13, content: '', id: KR6f0099_T_001-0364b12, ed: T, 'n': 0364b12}
   - {type: xml-element, offset: 13, content: '', id: lgT12p0364b1201, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT12p0364b1201}}
@@ -136,4 +134,4 @@ markers:
   - {type: xml-element, offset: 293, content: '', id: lgT12p0364b1201_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT12p0364b1201}}
   - {type: line-break, offset: 293, content: '', id: KR6f0099_T_001-0364c11, ed: T, 'n': 0364c11}
   back: []
-hash: sha256:a007b92ce59dd43a71dbbbd4b121d30aff38de7a7db64784a34d72e2a120189e
+hash: sha256:aee03c39c8a37e1e4beb6102ac6fdd67c6b74fea3834699c938a8733b85c7419
