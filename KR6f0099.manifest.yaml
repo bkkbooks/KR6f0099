@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6f0099/v1
 canonical_location: https://kanripo.org/bkk/KR6f0099/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 後出阿彌陀佛偈
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0099_000.yaml, hash: 'sha256:6d48bc3bd42b15f9d5fb75829276a7532404a437cec2e1f91d35a7c336d033e5'}
-  - {seq: 1, filename: KR6f0099_001.yaml, hash: 'sha256:b2f2b33ab45b7b217bf3c0c7d860d699612a13f5593286db734771807da00257'}
+  - {seq: 1, filename: KR6f0099_001.yaml, hash: 'sha256:0c6bf7dd3593dbb17a90b5c4a52a5b3ce09a1fa098e3358622492015e5280790'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6f0099_000.markers.yaml, hash: 'sha256:3b95721b37586b3e8f29dcb1c969605e61d38c65f7d71b0972b0ab02604656e9'}
-  - {seq: 1, role: markers, filename: assets/KR6f0099_001.markers.yaml, hash: 'sha256:aee03c39c8a37e1e4beb6102ac6fdd67c6b74fea3834699c938a8733b85c7419'}
+  - {seq: 1, role: markers, filename: assets/KR6f0099_001.markers.yaml, hash: 'sha256:43a7b85fbe8cc316c1b7a5e6d98695394855363424365468c6f704df82eae718'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 後出阿彌陀佛偈
   type: juan
   level: 1
-hash: sha256:563a48083924b64c990f1dbc996c5539f6d7145ae70a46e6a8700881544151eb
+hash: sha256:84f99616b803f6e55b6d171b28a47d9fa83b8de581c1c5d5472e5758097f2600
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
